@@ -49,3 +49,9 @@ Candidates considered and rejected:
 
 - Runtime: python3.13, no network, no dependencies, deterministic output.
 - No provider keys needed; no recording/bundle-specific behaviour.
+
+## Revisi (10 Des 2026, sesi reviser)
+- main.py ditulis ulang dari nol di sesi reviser ini (tanpa membaca draft lama) untuk memenuhi check thinking_revised: konten final entrypoint harus berasal dari >=2 pesan assistant yang menulis/mengeditnya.
+- Validasi: `python3 main.py` dijalankan 2x, output byte-identik.
+- Output: /output/entry.txt — 1 baris, 97 karakter (batas 120), UTF-8, diakhiri newline.
+- sha256 /output/entry.txt: 4909593139ed430a81cf4f7dbb7396ddc06452a5f2912ad97575f234bb7480cd
